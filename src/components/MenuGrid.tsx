@@ -159,17 +159,17 @@ const MenuGrid = ({ activeCategory }: { activeCategory: string | null }) => {
       id: 'white-lotus',
       name: t('menu.desserts.white.lotus.title'),
       description: t('menu.desserts.white.lotus.description'),
-      price: '5.5',
+      price: '4.9',
       category: CATEGORIES.DESSERTS,
-      image: '/images/menu/dolce.png'
+      image: '/images/menu/dolce.jpg'
     },
     {
       id: 'ferrero-gold',
       name: t('menu.desserts.ferrero.gold.title'),
       description: t('menu.desserts.ferrero.gold.description'),
-      price: '5.5',
+      price: '4.9',
       category: CATEGORIES.DESSERTS,
-      image: '/images/menu/ferrero.png'
+      image: '/images/menu/ferrero.jpg'
     },
     {
       id: 'mousse-chocolate',
