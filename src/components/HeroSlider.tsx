@@ -36,7 +36,7 @@ const HeroSlider = () => {
     },
     {
       id: 5,
-      image: '/images/menu/bogavante.png',
+      image: '/images/menu/carbonara-iberica.png',
       title: 'PASTA DEL MES',
       description: t('news.pasta_del_mes.description')
     }
